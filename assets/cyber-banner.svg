@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="360" viewBox="0 0 1500 360">
+<defs>
+ <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#06152e"/><stop offset=".55" stop-color="#082b55"/><stop offset="1" stop-color="#020814"/></linearGradient>
+ <linearGradient id="glow" x2="1"><stop stop-color="#0878d1"/><stop offset=".55" stop-color="#38bdf8"/><stop offset="1" stop-color="#0b5ed7"/></linearGradient>
+ <filter id="blur"><feGaussianBlur stdDeviation="8"/></filter>
+</defs>
+<rect width="1500" height="360" fill="url(#bg)"/>
+<g fill="none" stroke="#0878d1" opacity=".55" stroke-width="2">
+ <path d="M0 70H250l40 40h180l40-40h180M0 285h250l45-45h200l35 35h150M930 0v55l45 45h170l40-40h315M1030 360v-55l45-45h160l45 45h220"/>
+ <path d="M850 0v35l-40 40H650l-40 40h-90M1500 120h-190l-45 45h-120l-45 45h-90"/>
+</g>
+<g fill="#38bdf8"><circle cx="250" cy="70" r="5"/><circle cx="690" cy="70" r="5"/><circle cx="1180" cy="100" r="5"/><circle cx="1340" cy="270" r="5"/></g>
+<g transform="translate(1170 55)">
+ <circle cx="130" cy="120" r="105" fill="none" stroke="#0878d1" stroke-width="2" opacity=".6"/>
+ <circle cx="130" cy="120" r="83" fill="none" stroke="#38bdf8" stroke-width="2" opacity=".6"/>
+ <path d="M130 30l75 30v60c0 55-35 91-75 112-40-21-75-57-75-112V60z" fill="#06264a" stroke="#38bdf8" stroke-width="7"/>
+ <rect x="103" y="108" width="54" height="48" rx="8" fill="none" stroke="#7dd3fc" stroke-width="7"/>
+ <path d="M114 108V92a16 16 0 0 1 32 0v16" fill="none" stroke="#7dd3fc" stroke-width="7"/>
+ <circle cx="130" cy="130" r="6" fill="#7dd3fc"/>
+</g>
+<g transform="translate(95 80)">
+ <rect x="0" y="0" width="250" height="185" rx="18" fill="#06101f" stroke="#1679c9" stroke-width="3"/>
+ <rect x="18" y="18" width="214" height="130" rx="8" fill="#081d37"/>
+ <g stroke="#38bdf8" stroke-width="3" opacity=".8"><path d="M40 48h90M40 70h155M40 92h120M40 114h75"/></g>
+ <path d="M92 185h65l20 20H72z" fill="#0b315b" stroke="#1679c9" stroke-width="2"/>
+</g>
+<text x="750" y="150" fill="#fff" font-family="Arial,sans-serif" font-size="58" font-weight="700" text-anchor="middle" letter-spacing="3">HARI PRASATH</text>
+<text x="750" y="205" fill="#38bdf8" font-family="Arial,sans-serif" font-size="24" font-weight="700" text-anchor="middle" letter-spacing="7">CYBERSECURITY • AI • TECHNOLOGY</text>
+<path d="M520 238h460" stroke="url(#glow)" stroke-width="3"/>
+<text x="750" y="285" fill="#dbeafe" font-family="Arial,sans-serif" font-size="22" text-anchor="middle" letter-spacing="5">LEARN  •  BUILD  •  SECURE</text>
+</svg>
