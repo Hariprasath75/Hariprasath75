@@ -1,6 +1,9 @@
 <!-- BLUE CYBERSECURITY HEADER -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:06152E,50:075985,100:38BDF8&height=220&section=header&text=HARI%20PRASATH&fontSize=48&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=CYBERSECURITY%20%7C%20AI%20%7C%20TECHNOLOGY&descAlignY=60&descSize=16" width="100%" alt="Hari Prasath cybersecurity banner" />
+  <img src="assets/cyber-banner.svg" width="100%" alt="Hari Prasath blue cybersecurity banner" />
+</p>
+<p align="center">
+  <img src="assets/avatar.svg" width="170" alt="Hari Prasath illustrated developer avatar" />
 </p>
 
 <h3 align="center">
